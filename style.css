@@ -1,0 +1,128 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html,
+body {
+  position: relative;
+  height: 100%; 
+  background: #f5f5f5;
+  font-size: 14px;
+  color: #2b2b2b;
+}
+
+h1 {
+  text-align: center;
+}
+
+.testimonials__header {
+  max-width: 700px;
+  padding-top: 80px;
+  margin: 0 auto;
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.testimonials__subtitle {
+  padding-top: 15px;
+  font-size: 1.1rem;
+}
+
+.testi__container {
+  height: auto;
+  width: 100%;
+  padding: 40px 240px 60px;
+    align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.testimonials {
+  position: relative;
+  max-width: 340px;
+  width: 100%;
+  margin-left: 70px;
+  padding-left: 70px 0;
+
+
+}
+
+.testimonials-slider-wrapper {
+  width: 100%;
+  height: 50%;
+  background: #ffdbdb;
+  border-radius: 15px;
+  padding: 25px 15px 10px 30px;
+  margin-top: 100px;
+  overflow: hidden;
+}
+
+.testi__container .testimonials-swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.testimonials-swiper-slide .testi__top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.testimonials-swiper-slide .testi__info {
+  display: flex;
+  flex-direction: column;
+  color: #222;
+}
+
+.testimonials .images {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.testimonials-swiper-slide .name {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.testimonials-swiper-slide .job {
+  margin-top: 6px;
+  color: #777;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.testimonials-swiper-slide .stars {
+  align-self: center;
+}
+
+.testimonials-swiper-slide .stars img {
+  display: block;
+  width: 300px;
+  margin: -50px;
+}
+
+.testimonials-swiper-slide p {
+  max-width: 260px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #666;
+}
+
+.swiper-pagination {
+  padding-bottom: -50px;
+}
